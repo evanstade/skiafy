@@ -265,10 +265,7 @@ function HandleNode(svgNode, scaleX, scaleY, translateX, translateY, preserveFil
           output += ToCommand(command.command) + ', ';
           for (i in command.args) {
             var point = command.args[i];
-            output += point;
-            if (typeof point == 'number' && ((point * 10) % 10 != 0))
-              output += 'f';
-            output += ', ';
+            output += point + ', ';
           }
           output = output.trim() + '\n';
         }
