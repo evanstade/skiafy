@@ -63,8 +63,7 @@ expected:
 `CANVAS_DIMENSIONS, 16,
 FILL_RULE_NONZERO,
 MOVE_TO, 1, 2,
-LINE_TO, 3, 4,
-CLOSE`},
+LINE_TO, 3, 4`},
 
 'implicit_r_lineto': {
 svg:
@@ -110,4 +109,16 @@ V_LINE_TO, 1,
 V_LINE_TO, 1,
 CLOSE`},
 
+'check': {
+svg:
+`
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"><path stroke="#13343B" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M15 19l2 2 4-4"/></svg>
+`,
+expected:
+`CANVAS_DIMENSIONS, 24,
+FILL_RULE_NONZERO,
+STROKE, 1.75,
+MOVE_TO, 15, 19,
+R_LINE_TO, 2, 2,
+R_LINE_TO, 4, -4`},
 };
