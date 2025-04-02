@@ -147,8 +147,6 @@ function HandleNode(svgNode, scaleX, scaleY, translateX, translateY, preserveFil
         }
         var commands = [];
         var path = svgElement.getAttribute('d').replace(/,/g, ' ').trim();
-        if (path.slice(-1).toLowerCase() !== 'z')
-          path += 'z';
         while (path) {
           var point = parseFloat(path);
           if (isNaN(point)) {
@@ -240,9 +238,9 @@ function HandleNode(svgNode, scaleX, scaleY, translateX, translateY, preserveFil
                 if (path[i] == '.' && ++dotsSeen == 1)
                   continue;
 
-                path = path.substr(i);
                 break;
               }
+              path = path.substr(i);
             }
 
           }

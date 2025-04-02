@@ -20,6 +20,7 @@ testCases = [
   { name: 'implicit_r_lineto' },
   { name: 'repeat_r_vh_lineto' },
   { name: 'fill_rule_evenodd' },
+  { name: 'check' },
 ]
 
 function runTests() {
